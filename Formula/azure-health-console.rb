@@ -1,15 +1,15 @@
 class AzureHealthConsole < Formula
   desc "Read-only Azure health console: triage, dependencies, cost and security in a local page"
   homepage "https://github.com/RafaelSonego/azure-health-console"
-  url "https://files.pythonhosted.org/packages/source/a/azure-health-console/azure_health_console-1.6.0.tar.gz"
-  sha256 "6b5d728ee8501c773e4615fcd7122ef29b8aa9ac10ab1e3931962ee267ea57c4"
+  url "https://files.pythonhosted.org/packages/source/a/azure-health-console/azure_health_console-1.7.0.tar.gz"
+  sha256 "a343727d983e3e82459e587268f9f39990a68b5cbf01d08856ba3bbd6d4bb528"
   license "MIT"
 
-  depends_on "python@3.13"
+  depends_on "python@3.14"
 
   def install
     # Its own virtual environment; dependencies are the release's locked versions, each checked by its hash.
-    system Formula["python@3.13"].opt_bin/"python3.13", "-m", "venv", libexec
+    system Formula["python@3.14"].opt_bin/"python3.14", "-m", "venv", libexec
     system libexec/"bin/pip", "install", "--no-cache-dir", "--require-hashes", "-r", buildpath/"requirements-release.txt"
     system libexec/"bin/pip", "install", "--no-cache-dir", "--no-deps", buildpath
     bin.install_symlink libexec/"bin/azure-health-console"
