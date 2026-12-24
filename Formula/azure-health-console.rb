@@ -1,8 +1,8 @@
 class AzureHealthConsole < Formula
   desc "Read-only Azure health console: triage, dependencies, cost and security in a local page"
   homepage "https://github.com/RafaelSonego/azure-health-console"
-  url "https://files.pythonhosted.org/packages/source/a/azure-health-console/azure_health_console-2.0.1.tar.gz"
-  sha256 "aa9262068a46a43626c423c3175735414444e96949f955edb06f82cbeaa6bbfc"
+  url "https://files.pythonhosted.org/packages/source/a/azure-health-console/azure_health_console-2.1.0.tar.gz"
+  sha256 "feeff1f0e26cf959b2914f7f67844bdd491ccde936c9fd3611fdf34a19928253"
   license "MIT"
 
   depends_on "python@3.14"
